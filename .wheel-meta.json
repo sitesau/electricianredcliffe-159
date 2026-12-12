@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1184,
+  "structure": "umbrella",
+  "slug": "electricianredcliffe-159",
+  "project": "electrical-services-redcliffe-how-to-choose-2c1b7d76ed600e4eb63",
+  "parent_t1_ref": "electricianredcliffe-010",
+  "node_role": "buffer",
+  "money_target": "electricianredcliffe.au",
+  "primary_kw": "electrical services redcliffe how to choose",
+  "intended_url": "https://sites-e470-2.web.app/electrical-services-redcliffe-how-to-choose-2c1b7d76ed600e4eb63/",
+  "tier": "T2",
+  "writeback_nonce": "33dff026ffecdfa9",
+  "links": [
+    {
+      "target_url": "https://electrical-services-redcliffe-electricianredcliffe-010-3f750b.gitlab.io/",
+      "anchor": "https://electrical-services-redcliffe-electricianredcliffe-010-3f750b.gitlab.io/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
